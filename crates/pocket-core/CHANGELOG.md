@@ -7,6 +7,12 @@ application keeps its own changelog at the repository root.
 
 ## [Unreleased]
 
+## [2.0.7] - 2026-12-16
+
+### Changed
+
+- `cosmic-pim-core` 8, up from 7; nothing from it is in this crate's API.
+
 ## [2.0.6] - 2026-11-28
 
 ### Changed

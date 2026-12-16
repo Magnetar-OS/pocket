@@ -23,7 +23,7 @@
 
 use std::path::{Path, PathBuf};
 
-use cosmic::app::{Core, Task, context_drawer};
+use cosmic::app::{Core, Task};
 use cosmic::iced::{Alignment, Length};
 use cosmic::prelude::*;
 use cosmic::widget::about::About;
@@ -883,15 +883,11 @@ impl cosmic::Application for AppModel {
         None
     }
 
-    fn context_drawer(&self) -> Option<context_drawer::ContextDrawer<'_, Self::Message>> {
-        if !self.core.window.show_context {
-            return None;
-        }
-        Some(context_drawer::about(
-            &self.about,
-            |url| Message::LaunchUrl(url.to_string()),
+    fn context_drawer(&self) -> widget::ContextDrawer<'_, Self::Message> {
+        widget::context_drawer(
+            widget::about(&self.about, |url| Message::LaunchUrl(url.to_string())),
             Message::ToggleAbout,
-        ))
+        )
     }
 
     fn view(&self) -> Element<'_, Self::Message> {
@@ -1051,7 +1047,7 @@ impl cosmic::Application for AppModel {
                 }
             }
             Message::ToggleAbout => {
-                self.core.window.show_context = !self.core.window.show_context;
+                self.core.toggle_show_context();
             }
             Message::LaunchUrl(url) => {
                 if let Err(why) = open::that_detached(&url) {
