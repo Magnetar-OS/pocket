@@ -8,6 +8,7 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- Rebuilt against the current COSMIC libraries (libcosmic `19129b6`).
 - Built on cosmic-pim 8; pocket-core 2.0.7 carries the library move.
 
 ## [1.4.12] - 2026-11-28
