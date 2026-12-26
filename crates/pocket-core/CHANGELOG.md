@@ -7,6 +7,13 @@ application keeps its own changelog at the repository root.
 
 ## [Unreleased]
 
+## [2.0.8] - 2026-12-26
+
+### Changed
+
+- `cosmic-pim-core` 8.0.2, zip 9.10.1.
+- The minimum supported Rust version is 1.101.0, raised from 1.100.1.
+
 ## [2.0.7] - 2026-12-16
 
 ### Changed

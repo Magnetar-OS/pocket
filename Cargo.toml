@@ -21,7 +21,7 @@ edition = "2024"
 license = "GPL-3.0-only"
 description = "Pocket — passes, tickets and cards for the COSMIC desktop"
 repository = "https://github.com/Magnetar-OS/pocket"
-rust-version = "1.100.1"
+rust-version = "1.101.0"
 # Not a crates.io artefact: the short name there belongs to an unrelated crate,
 # and the application ships through Magnetar packaging. `pocket-core` is the
 # published half. See LICENSING.md.
@@ -34,7 +34,7 @@ publish = false
 xdgen = "0.1"
 
 [dependencies]
-pocket-core = { path = "crates/pocket-core", version = "2.0.7" }
+pocket-core = { path = "crates/pocket-core", version = "2.0.8" }
 
 i18n-embed = { version = "0.16", features = ["fluent-system", "desktop-requester"] }
 i18n-embed-fl = "0.10"
@@ -86,7 +86,7 @@ tempfile = "3"
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }
 # To build a `.pkpass` for "Open with Pocket" to read, with a manifest the
 # reader accepts: the same two pocket-core's own tests use.
-zip = { version = "9.10.0", default-features = false, features = ["deflate"] }
+zip = { version = "9.10.1", default-features = false, features = ["deflate"] }
 sha1 = "0.11.0"
 
 [[bin]]

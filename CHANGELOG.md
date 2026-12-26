@@ -6,6 +6,11 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Built with Rust 1.101.0, now the minimum supported version (was 1.100.1).
+- Built on zip 9.10.1 and cosmic-pim 8.0.2; pocket-core 2.0.8 carries both.
+
 ## [1.4.13] - 2026-12-22
 
 ### Changed
