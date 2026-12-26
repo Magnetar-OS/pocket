@@ -4198,7 +4198,7 @@ dependencies = [
 
 [[package]]
 name = "pocket"
-version = "1.4.13"
+version = "1.4.14"
 dependencies = [
  "ashpd",
  "chrono",

@@ -6,6 +6,8 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.4.14] - 2026-12-26
+
 ### Changed
 
 - Rebuilt against the current COSMIC libraries (libcosmic `ea55b48`).
@@ -277,7 +279,8 @@ a pass on screen whose barcode a reader can scan.
 
 See [ROADMAP.md](ROADMAP.md) for what comes next.
 
-[Unreleased]: https://github.com/Magnetar-OS/pocket/compare/v1.4.13...HEAD
+[Unreleased]: https://github.com/Magnetar-OS/pocket/compare/v1.4.14...HEAD
+[1.4.14]: https://github.com/Magnetar-OS/pocket/compare/v1.4.13...v1.4.14
 [1.4.13]: https://github.com/Magnetar-OS/pocket/compare/v1.4.12...v1.4.13
 [1.4.12]: https://github.com/Magnetar-OS/pocket/compare/v1.4.11...v1.4.12
 [1.4.11]: https://github.com/Magnetar-OS/pocket/compare/v1.4.10...v1.4.11
